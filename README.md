@@ -15,7 +15,7 @@ Generated illustrations in a Nous Research / Hermes Agent theme. Some are styliz
 ## Installation
 
 ```bash
-omarchy theme install https://github.com/ponzgpt/omarchy-nous-theme
+omarchy theme install https://github.com/javierponz/omarchy-nous-theme
 ```
 
 ## License
